@@ -396,6 +396,7 @@ GameObject:
   - component: {fileID: 806472011}
   - component: {fileID: 806472013}
   - component: {fileID: 806472012}
+  - component: {fileID: 806472014}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -475,6 +476,21 @@ MonoBehaviour:
   estrada: {fileID: 1103289706}
   aumentoPorSegundo: 0.05
   velocidadeMaxima: 3
+--- !u!114 &806472014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 806472008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 317285baa61005d4194b65d8075e05c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TelaInicialUI
+  titulo: RODOVIA INFINITA
+  instrucoes: "\u2190 / \u2192 ou A / D para trocar de faixa\nDesvie dos obst\xE1culos!"
+  textoBotao: JOGAR
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
